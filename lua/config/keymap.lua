@@ -15,9 +15,11 @@ vim.keymap.set({ 'n' }, '<A-l>', '<C-w>l')
 
 vim.keymap.set({ 't', 'i' }, 'jk', '<C-\\><C-n>', { desc = 'Exit insert mode' })
 
+
 -- lsp related keymaps
 wk.add({
     { '<leader>l', group = 'lsp' },
+    { "<leader>w" , group =  "window" },
     {
         '<leader>lh',
         function()
@@ -26,7 +28,14 @@ wk.add({
         desc = 'LSP - Toggle Inlay Hints',
     },
     { '<leader>lf', '<cmd>lua vim.lsp.buf.format()<cr>', desc = 'LSP - Format' },
+    { "<leader>ws", "<cmd>split<cr>", desc = "Window - Split" },
+    { "<leader>wv", "<cmd>vsplit<cr>", desc = "Window - Vertical Split" },
+    { "<leader>wq", "<cmd>quit<cr>" , desc = "Window - Quit" },
 })
+
+vim.keymap.set({ 'n' }, '<leader>ws', '<cmd>split<cr>', { desc = 'Window - Split' })
+vim.keymap.set({ 'n' }, '<leader>wv', '<cmd>vsplit<cr>', { desc = 'Window - Vertical Split' })
+vim.keymap.set({ 'n' }, '<leader>wq', '<cmd>quit<cr>', { desc = 'Window - Quit' })
 
 vim.keymap.set({ 'n' }, '<leader>lh', function()
     vim.lsp.inlay_hint.enable(not vim.lsp.inlay_hint.is_enabled())
