@@ -1,0 +1,12 @@
+return {
+    'catppuccin/nvim',
+    lazy = false,
+    name = 'catppuccin',
+    priority = 1000,
+    config = function()
+        require('catppuccin').setup({
+            flavor = 'frappe',
+        })
+        vim.cmd([[colorscheme catppuccin-nvim]])
+    end,
+}
