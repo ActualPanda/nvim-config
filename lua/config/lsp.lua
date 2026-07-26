@@ -4,4 +4,4 @@ vim.lsp.config("*", {
     capabilities = capabilities,
 })
 
-vim.lsp.enable({ 'zls', 'luals' })
+vim.lsp.enable({ 'luals' })
