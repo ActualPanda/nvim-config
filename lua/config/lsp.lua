@@ -1,2 +1,1 @@
-vim.lsp.config('luals', {})
-vim.lsp.enable('luals')
+vim.lsp.enable({ 'zls', 'luals' })
