@@ -1,6 +1,6 @@
 -- globals
-vim.g.mapleader = " "
-vim.g.maplocalleader = "\\"
+vim.g.mapleader = ' '
+vim.g.maplocalleader = '\\'
 
 -- options
 vim.o.number = true -- Show line numbers in a column.

@@ -1,14 +1,14 @@
 return {
-    "folke/which-key.nvim",
-    event = "VeryLazy",
+    'folke/which-key.nvim',
+    event = 'VeryLazy',
     opts = {},
     keys = {
-        { 
-            "<leader>?", 
+        {
+            '<leader>?',
             function()
-                require("which-key").show({ global = false })
-            end, 
-            desc = "Which-Key - Buffer Local Keymaps",
+                require('which-key').show({ global = false })
+            end,
+            desc = 'Which-Key - Buffer Local Keymaps',
         },
     },
 }
