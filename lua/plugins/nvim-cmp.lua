@@ -23,7 +23,7 @@ return {
                 documentation = cmp.config.window.bordered(),
             },
             mapping = cmp.mapping.preset.insert({
-                ['<C-Space>'] = cmp.mapping(function(fallback)
+                ['<cr>'] = cmp.mapping(function(fallback)
                     if cmp.visible() then
                         if luasnip.expandable() then
                             luasnip.expand()
@@ -58,11 +58,12 @@ return {
                 end, { 'i', 's' }),
                 ['<C-b>'] = cmp.mapping.scroll_docs(-4),
                 ['<C-f>'] = cmp.mapping.scroll_docs(4),
-                ["<CR>"] = cmp.mapping.abort(),
+                ['<C-e>'] = cmp.mapping.abort(),
             }),
             sources = cmp.config.sources({
                 { name = 'nvim_lsp' },
                 { name = 'luasnip' }, -- For luasnip users.
+                { name = "lazydev", group_index = 0 },
             }, {
                 { name = 'buffer' },
             }),
