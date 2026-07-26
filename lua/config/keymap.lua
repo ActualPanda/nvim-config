@@ -22,11 +22,14 @@ wk.add({
     { "<leader>lh",  function()
         vim.lsp.inlay_hint.enable(not vim.lsp.inlay_hint.is_enabled())
     end, desc = "LSP - Toggle Inlay Hints" },
+    { "<leader>lf", "<cmd>lua vim.lsp.buf.format()<cr>", desc = "LSP - Format" },
 })
 
 vim.keymap.set({ "n" }, "<leader>lh", function()
     vim.lsp.inlay_hint.enable(not vim.lsp.inlay_hint.is_enabled())
 end, { desc = "LSP - Toggle Inlay Hints" })
+
+vim.keymap.set({ "n" }, "<leader>lf", "<cmd>lua vim.lsp.buf.format()<cr>", { desc = "LSP - Format" })
 
 local commands = {
     { mode = {"n", "v"}, old = "gra", new = "<leader>la", command = "<cmd>lua vim.lsp.buf.code_action({ apply = false })<cr>", desc = "LSP - Code Action" },
